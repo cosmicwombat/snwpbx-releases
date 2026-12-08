@@ -20,6 +20,13 @@
    "bundle_sha256": "e658cf6f064c80974e5878d48860c8b6645377f6bef9b9625517114adcf3616e",
    "security": false,
    "changes": "A master admin can install the newest version from the editor, under Server, Health, \"Versions\": install now, skip a version, go back to the version of before, or let the server install by itself in an hour of the day (off unless switched on). Only a version from the maker's signed list is ever taken. A new help page for master admins, \"Updating: who does what\", says who is responsible for what and gives the steps for each; a short page for every admin, \"When the phone system is updated\", says what a tenant admin does. After an update the browser shows the new page without a forced reload."
+  },
+  {
+   "version": "1.4.0",
+   "date": "2026-12-08",
+   "bundle_sha256": "18f35325e0234363a570fe59f32ede45cb8cd3d85cd87c84022611e1d43f596b",
+   "security": false,
+   "changes": "A master admin can make a tenant's connection at Telnyx from the editor: on the Numbers tab, in \"Outside line\", the button \"Create at Telnyx\" makes the connection and chooses its tech prefix. On the same tab, \"Find a number at Telnyx\" shows free local numbers of an area code with their monthly cost and buys one after a question that names the cost. The master admins get an e-mail when a number was bought, when an order failed, and when a number was removed (it is still charged for at Telnyx). A tech prefix typed by hand is now held against Telnyx before it is saved. This version adds a table and a column to the database; if its installation fails, the update program puts the database back as it was, and it now leaves FreeSWITCH running while it does."
   }
  ]
 }
