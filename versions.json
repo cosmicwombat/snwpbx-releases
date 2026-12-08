@@ -13,6 +13,13 @@
    "bundle_sha256": "bff8a500fbe6f286f7a82c2e70273ff276df9d870b5b25074a813a96d62298a8",
    "security": false,
    "changes": "The server learns of a newer version by itself: once a day it asks a signed list, and Health says under \"Versions\" whether there is a newer version and what changed. Nothing is installed by this. The update program now puts the timers of the system in place."
+  },
+  {
+   "version": "1.3.0",
+   "date": "2026-12-08",
+   "bundle_sha256": "e658cf6f064c80974e5878d48860c8b6645377f6bef9b9625517114adcf3616e",
+   "security": false,
+   "changes": "A master admin can install the newest version from the editor, under Server, Health, \"Versions\": install now, skip a version, go back to the version of before, or let the server install by itself in an hour of the day (off unless switched on). Only a version from the maker's signed list is ever taken. A new help page for master admins, \"Updating: who does what\", says who is responsible for what and gives the steps for each; a short page for every admin, \"When the phone system is updated\", says what a tenant admin does. After an update the browser shows the new page without a forced reload."
   }
  ]
 }
