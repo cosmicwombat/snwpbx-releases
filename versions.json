@@ -1,0 +1,18 @@
+{
+ "versions": [
+  {
+   "version": "1.1.1",
+   "date": "2026-12-07",
+   "bundle_sha256": "4e123880fc0c41a8609dd5d34a12b724449618dd578122fd0bb75523336778c8",
+   "security": false,
+   "changes": "Health's certificate line is right on a server whose own name leads, from the server itself, to an inside address. The update program is part of the bundle."
+  },
+  {
+   "version": "1.2.0",
+   "date": "2026-12-08",
+   "bundle_sha256": "bff8a500fbe6f286f7a82c2e70273ff276df9d870b5b25074a813a96d62298a8",
+   "security": false,
+   "changes": "The server learns of a newer version by itself: once a day it asks a signed list, and Health says under \"Versions\" whether there is a newer version and what changed. Nothing is installed by this. The update program now puts the timers of the system in place."
+  }
+ ]
+}
