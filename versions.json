@@ -27,6 +27,13 @@
    "bundle_sha256": "18f35325e0234363a570fe59f32ede45cb8cd3d85cd87c84022611e1d43f596b",
    "security": false,
    "changes": "A master admin can make a tenant's connection at Telnyx from the editor: on the Numbers tab, in \"Outside line\", the button \"Create at Telnyx\" makes the connection and chooses its tech prefix. On the same tab, \"Find a number at Telnyx\" shows free local numbers of an area code with their monthly cost and buys one after a question that names the cost. The master admins get an e-mail when a number was bought, when an order failed, and when a number was removed (it is still charged for at Telnyx). A tech prefix typed by hand is now held against Telnyx before it is saved. This version adds a table and a column to the database; if its installation fails, the update program puts the database back as it was, and it now leaves FreeSWITCH running while it does."
+  },
+  {
+   "version": "1.4.1",
+   "date": "2026-12-09",
+   "bundle_sha256": "5c6dec83af5721b23e4a43786caee8fbea86629009332b53ab9fec2d67463baa",
+   "security": false,
+   "changes": "Health now says when the database lacks a table or a column that the running version needs. Until now a server in that state showed every check as right while parts of it, outside calls among them, could not work. The line \"The database\" under Server, Health, names what is missing; the master admins are mailed about it as about any other trouble. Nothing else changes, and the database itself is not changed by this version."
   }
  ]
 }
