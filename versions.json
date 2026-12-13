@@ -41,6 +41,27 @@
    "bundle_sha256": "c614c63146e9c01232ff64cb6d30b36d86c9e2ba1d07f569b8910d064624c698",
    "security": false,
    "changes": "When a new certificate waits to be loaded into the phone system (after a tenant was made, removed or renamed, or at a renewal), a notice at the top of every page now tells master admins so, says at what hour of the night it loads by itself, and offers \"Load now\", so that it can be done while someone can look at a phone. Loading makes every phone drop for some seconds. If the phone system does not come back after a load, the server now restarts it once by itself, when no call is up; this can be switched off under Server, Certificate. The database itself is not changed by this version."
+  },
+  {
+   "version": "1.5.1",
+   "date": "2026-12-10",
+   "bundle_sha256": "90eaa132996b0bebcf4147be09324acd8cf84edaa0c68dc3efa74a86b95db008",
+   "security": false,
+   "changes": "Two small things on the server's own side. Before the server restarts the phone system by itself (which it does once, when the phone system does not come back after a certificate was loaded), it now writes down what can be read of FreeSWITCH at that moment, in a folder on the server for root only, so that the cause can be looked for afterwards. And the installer now says at its end whether root can log in to the server with a password, with the safe steps to change that in its text. Nothing in the editor changes, and the database itself is not changed by this version."
+  },
+  {
+   "version": "1.7.0",
+   "date": "2026-12-12",
+   "bundle_sha256": "d636760e5ec859d1c0b6e4f96dc0ef5efba17c368e186a77811f2d398d419bf0",
+   "security": false,
+   "changes": "Say it and it is live: an admin calls in, by *55 from a desk phone or by a Say it box from a mobile, gives their PIN, and says what callers should hear and until when. The AI writes it as a short notice, reads it back, and puts it live only on a spoken yes. Callers hear it at a Notice box until its end, at most 14 days. A master admin ticks under Server, Say it which tenants' admins may use it; each admin sets their Say it phones and PIN on the Notice tab. It counts against the tenant's AI limits. And, on the server's own side, a first AI test caller: a made-up caller calls one of a tenant's flows from inside the server, without ringing anyone, and the result is kept; for now it is started by a command on the server only. The database gets one new table, added by the update itself."
+  },
+  {
+   "version": "1.8.0",
+   "date": "2026-12-13",
+   "bundle_sha256": "26ffd2c3d3cd13590257837a14830ac988706e815d056aee99e2938ae2159114",
+   "security": false,
+   "changes": "Hold music made for you: each tenant chooses the music its callers hear on hold, while parked and while they wait in a Queue box, from its own sounds (Sounds tab, Hold music); with no choice it is the standard music, as before. On the same tab, Make music: describe the music in a sentence, choose 30 seconds to 5 minutes, and ElevenLabs makes a piece without singing in a few seconds, charged to the tenant at $0.15 a minute on its AI costs page, up to 20 minutes a month unless a master admin sets another limit. A master admin may always make music; a tenant's own admins only where ticked under Server, Hold music. Making music needs the server's ElevenLabs key to have the permission Music Generation. And Say it: a caller who hangs up during the conversation is an ordinary end. The database keeps its shape."
   }
  ]
 }
