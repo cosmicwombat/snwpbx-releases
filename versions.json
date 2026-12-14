@@ -62,6 +62,13 @@
    "bundle_sha256": "26ffd2c3d3cd13590257837a14830ac988706e815d056aee99e2938ae2159114",
    "security": false,
    "changes": "Hold music made for you: each tenant chooses the music its callers hear on hold, while parked and while they wait in a Queue box, from its own sounds (Sounds tab, Hold music); with no choice it is the standard music, as before. On the same tab, Make music: describe the music in a sentence, choose 30 seconds to 5 minutes, and ElevenLabs makes a piece without singing in a few seconds, charged to the tenant at $0.15 a minute on its AI costs page, up to 20 minutes a month unless a master admin sets another limit. A master admin may always make music; a tenant's own admins only where ticked under Server, Hold music. Making music needs the server's ElevenLabs key to have the permission Music Generation. And Say it: a caller who hangs up during the conversation is an ordinary end. The database keeps its shape."
+  },
+  {
+   "version": "1.8.1",
+   "date": "2026-12-13",
+   "bundle_sha256": "d0faf9de240940793ab0befab997a54c9e0545d5fe6e11cfb05bd9771ffa0cb1",
+   "security": false,
+   "changes": "A correction of the AI test caller of 1.7.0, which on a real call began no turn at all: between the prompts of the flow it now hears silence, as on a phone line, and it is told first that the call has begun. What Google sent back during each test call is now counted and kept with it, never its words. Nothing else changes, and the database is not changed by this version."
   }
  ]
 }
