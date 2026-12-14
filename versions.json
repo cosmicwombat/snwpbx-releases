@@ -69,6 +69,20 @@
    "bundle_sha256": "d0faf9de240940793ab0befab997a54c9e0545d5fe6e11cfb05bd9771ffa0cb1",
    "security": false,
    "changes": "A correction of the AI test caller of 1.7.0, which on a real call began no turn at all: between the prompts of the flow it now hears silence, as on a phone line, and it is told first that the call has begun. What Google sent back during each test call is now counted and kept with it, never its words. Nothing else changes, and the database is not changed by this version."
+  },
+  {
+   "version": "1.9.0",
+   "date": "2026-12-14",
+   "bundle_sha256": "5419e7977c14cb31490aea68ef0578e210bd425030f739a9b74ff43ef3951d34",
+   "security": false,
+   "changes": "The caller check (Prove it): a caller says they are a colleague, perhaps with a copied voice? Put the caller on hold and dial *56 and that colleague's extension. Their own phones ring, desk phone and the outside numbers of their Follow Me list at once, and they press 1 if it is them, 2 if it is not; you hear the answer, and the tenant's admins are mailed when it is \"not me\". A master admin switches it on per tenant under Server, Caller checks; the spoken sentences are made once by ElevenLabs then. Checks are listed under Reports, Caller checks and kept 90 days, with no phone number. The database gains one table, prove_checks."
+  },
+  {
+   "version": "2.0.0",
+   "date": "2026-12-14",
+   "bundle_sha256": "ca8fc1e21f4d387d584853862a9e429267e8aff303a83377771387a9078769d7",
+   "security": false,
+   "changes": "The onboarding call: set a new customer up from one call. A master admin books a session in one of three reserved rooms (Server, Onboarding); a listed host extension opens it with *571 and the host PIN, and the customer joins through a flow's Onboarding room box with the guest PIN. Everyone is told that the call is recorded and that an AI assistant listens. The AI note-taker writes down who said what, encrypted and seen by master admins only; a list shows what is still to ask; and the AI writes a setup file from the notes. You look at every item, press Check, then Import: a new tenant with its locations, extensions, page groups, greetings and call flows, the flows switched off; Undo the import for 24 hours. A setup file never buys or points a number and holds no 911 address, password or PIN. Also: the Support tab is now Remote phone camera (RPC), a second row under Phones. The database gains two tables, setup_files and onboarding_sessions, and the server one secret that this update makes by itself and never shows: the key the notes are encrypted with."
   }
  ]
 }
