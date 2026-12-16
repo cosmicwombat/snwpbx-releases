@@ -83,6 +83,13 @@
    "bundle_sha256": "ca8fc1e21f4d387d584853862a9e429267e8aff303a83377771387a9078769d7",
    "security": false,
    "changes": "The onboarding call: set a new customer up from one call. A master admin books a session in one of three reserved rooms (Server, Onboarding); a listed host extension opens it with *571 and the host PIN, and the customer joins through a flow's Onboarding room box with the guest PIN. Everyone is told that the call is recorded and that an AI assistant listens. The AI note-taker writes down who said what, encrypted and seen by master admins only; a list shows what is still to ask; and the AI writes a setup file from the notes. You look at every item, press Check, then Import: a new tenant with its locations, extensions, page groups, greetings and call flows, the flows switched off; Undo the import for 24 hours. A setup file never buys or points a number and holds no 911 address, password or PIN. Also: the Support tab is now Remote phone camera (RPC), a second row under Phones. The database gains two tables, setup_files and onboarding_sessions, and the server one secret that this update makes by itself and never shows: the key the notes are encrypted with."
+  },
+  {
+   "version": "2.0.1",
+   "date": "2026-12-16",
+   "bundle_sha256": "8530ba9deb5dfd5d78c6128ba50898db48f59d4c827b5e4dcb9c17117dbf3a29",
+   "security": false,
+   "changes": "Setup files, three corrections. A call flow or page group that the AI left without its own inside number now gets the next free one (from 5000, from 800), marked \"worked out\". A file that the checker refuses twice is no longer lost: it opens for review, each refused item says what is wrong, a \"?\" stands where something is missing, and the item cannot be ticked until you have corrected it with Correct. And downloaded setup files (Download an example, Download this file) come a part to a line, for reading and changing in a text editor. The database does not change."
   }
  ]
 }
